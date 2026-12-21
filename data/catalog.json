@@ -568,17 +568,17 @@
         },
         {
           "title": "Large Language Models Can Edit Robot Policies in Weight Space",
-          "url": "https://arxiv.org/abs/2612.14417v1",
+          "url": "https://arxiv.org/abs/2612.14417v2",
           "arxiv_id": "2612.14417",
-          "arxiv_version": 1,
-          "arxiv_status_version": 1,
+          "arxiv_version": 2,
+          "arxiv_status_version": 2,
           "en": {
-            "status": "arXiv preprint · 2026-12-09 · v1",
+            "status": "arXiv preprint · 2026-12-09 · v2",
             "type": "Empirical study",
             "note": "Studies model repair or adaptation through parameter changes."
           },
           "zh": {
-            "status": "arXiv 预印本 · 2026-12-09 · v1",
+            "status": "arXiv 预印本 · 2026-12-09 · v2",
             "type": "实证研究",
             "note": "研究通过参数修改进行模型修复或适配。"
           }
@@ -630,6 +630,91 @@
           },
           "zh": {
             "status": "arXiv 预印本 · 2026-12-07 · v1",
+            "type": "实证研究",
+            "note": "研究通过参数修改进行模型修复或适配。"
+          }
+        },
+        {
+          "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+          "url": "https://arxiv.org/abs/2612.27474v1",
+          "arxiv_id": "2612.27474",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-16 · v1",
+            "type": "Empirical study",
+            "note": "Studies model repair or adaptation through parameter changes."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-16 · v1",
+            "type": "实证研究",
+            "note": "研究通过参数修改进行模型修复或适配。"
+          }
+        },
+        {
+          "title": "Weight-Space Programming Needs a Standard Library",
+          "url": "https://arxiv.org/abs/2612.22773v1",
+          "arxiv_id": "2612.22773",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-14 · v1",
+            "type": "Empirical study",
+            "note": "Studies model repair or adaptation through parameter changes."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-14 · v1",
+            "type": "实证研究",
+            "note": "研究通过参数修改进行模型修复或适配。"
+          }
+        },
+        {
+          "title": "AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming",
+          "url": "https://arxiv.org/abs/2612.21586v2",
+          "arxiv_id": "2612.21586",
+          "arxiv_version": 2,
+          "arxiv_status_version": 2,
+          "en": {
+            "status": "arXiv preprint · 2026-12-14 · v2",
+            "type": "Empirical study",
+            "note": "Studies model repair or adaptation through parameter changes."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-14 · v2",
+            "type": "实证研究",
+            "note": "研究通过参数修改进行模型修复或适配。"
+          }
+        },
+        {
+          "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models",
+          "url": "https://arxiv.org/abs/2612.20369v1",
+          "arxiv_id": "2612.20369",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-13 · v1",
+            "type": "Empirical study",
+            "note": "Studies model repair or adaptation through parameter changes."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-13 · v1",
+            "type": "实证研究",
+            "note": "研究通过参数修改进行模型修复或适配。"
+          }
+        },
+        {
+          "title": "Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing",
+          "url": "https://arxiv.org/abs/2612.19633v1",
+          "arxiv_id": "2612.19633",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-12 · v1",
+            "type": "Empirical study",
+            "note": "Studies model repair or adaptation through parameter changes."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-12 · v1",
             "type": "实证研究",
             "note": "研究通过参数修改进行模型修复或适配。"
           }
@@ -916,6 +1001,74 @@
             "type": "实证研究",
             "note": "研究如何构造可执行的网络权重。"
           }
+        },
+        {
+          "title": "ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption",
+          "url": "https://arxiv.org/abs/2612.29914v1",
+          "arxiv_id": "2612.29914",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-18 · v1",
+            "type": "Empirical study",
+            "note": "Studies the construction of executable network weights."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-18 · v1",
+            "type": "实证研究",
+            "note": "研究如何构造可执行的网络权重。"
+          }
+        },
+        {
+          "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+          "url": "https://arxiv.org/abs/2612.29333v1",
+          "arxiv_id": "2612.29333",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-17 · v1",
+            "type": "Empirical study",
+            "note": "Studies the construction of executable network weights."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-17 · v1",
+            "type": "实证研究",
+            "note": "研究如何构造可执行的网络权重。"
+          }
+        },
+        {
+          "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+          "url": "https://arxiv.org/abs/2612.29121v1",
+          "arxiv_id": "2612.29121",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-17 · v1",
+            "type": "Empirical study",
+            "note": "Studies the construction of executable network weights."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-17 · v1",
+            "type": "实证研究",
+            "note": "研究如何构造可执行的网络权重。"
+          }
+        },
+        {
+          "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
+          "url": "https://arxiv.org/abs/2612.28354v1",
+          "arxiv_id": "2612.28354",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-17 · v1",
+            "type": "Empirical study",
+            "note": "Studies the construction of executable network weights."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-17 · v1",
+            "type": "实证研究",
+            "note": "研究如何构造可执行的网络权重。"
+          }
         }
       ]
     },
@@ -988,6 +1141,23 @@
           },
           "zh": {
             "status": "arXiv 预印本 · 2026-12-07 · v1",
+            "type": "实证研究",
+            "note": "研究权重空间中的能力写入、迁移或组合。"
+          }
+        },
+        {
+          "title": "Initializing Kolmogorov-Arnold Networks by Weight-Space Programming",
+          "url": "https://arxiv.org/abs/2612.23884v1",
+          "arxiv_id": "2612.23884",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-15 · v1",
+            "type": "Empirical study",
+            "note": "Studies capability installation, transfer or composition in weight space."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-15 · v1",
             "type": "实证研究",
             "note": "研究权重空间中的能力写入、迁移或组合。"
           }
@@ -1156,6 +1326,57 @@
           },
           "zh": {
             "status": "arXiv 预印本 · 2026-11-26 · v1",
+            "type": "基准",
+            "note": "提出或研究用于评估权重空间编程的任务。"
+          }
+        },
+        {
+          "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data",
+          "url": "https://arxiv.org/abs/2612.26234v1",
+          "arxiv_id": "2612.26234",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-16 · v1",
+            "type": "Benchmark",
+            "note": "Proposes or studies evaluation tasks for weight-space programming."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-16 · v1",
+            "type": "基准",
+            "note": "提出或研究用于评估权重空间编程的任务。"
+          }
+        },
+        {
+          "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+          "url": "https://arxiv.org/abs/2612.25872v1",
+          "arxiv_id": "2612.25872",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-16 · v1",
+            "type": "Benchmark",
+            "note": "Proposes or studies evaluation tasks for weight-space programming."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-16 · v1",
+            "type": "基准",
+            "note": "提出或研究用于评估权重空间编程的任务。"
+          }
+        },
+        {
+          "title": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car",
+          "url": "https://arxiv.org/abs/2612.19363v1",
+          "arxiv_id": "2612.19363",
+          "arxiv_version": 1,
+          "arxiv_status_version": 1,
+          "en": {
+            "status": "arXiv preprint · 2026-12-11 · v1",
+            "type": "Benchmark",
+            "note": "Proposes or studies evaluation tasks for weight-space programming."
+          },
+          "zh": {
+            "status": "arXiv 预印本 · 2026-12-11 · v1",
             "type": "基准",
             "note": "提出或研究用于评估权重空间编程的任务。"
           }
@@ -2765,14 +2986,27 @@
       "@misc{arxiv_2612_16385,\n  title = {{DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing}},\n  author = {Zirui Li and Zhiqi Mao and Dongming Wu and Qihang Huang and Zhan Chen and Zhidong Wang and Zitong Shan and Ziwei Liu and Chen Lv},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.16385},\n  url = {https://arxiv.org/abs/2612.16385v1},\n  note = {arXiv preprint, v1}\n}",
       "@misc{arxiv_2612_15908,\n  title = {{Can Weight-Space Programming Misalign LLMs?}},\n  author = {Gandharv Mahajan},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.15908},\n  url = {https://arxiv.org/abs/2612.15908v1},\n  note = {arXiv preprint, v1}\n}",
       "@misc{arxiv_2612_14947,\n  title = {{From Diagnosis to Repair: An Empirical Study of Weight-Space Programming}},\n  author = {Fabian Schmeisser and Nauman Riaz and Khola Naseem and Nabeel Khalid and Andreas Dengel and Sheraz Ahmed},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.14947},\n  url = {https://arxiv.org/abs/2612.14947v1},\n  note = {arXiv preprint, v1}\n}",
-      "@misc{arxiv_2612_14417,\n  title = {{Large Language Models Can Edit Robot Policies in Weight Space}},\n  author = {Sungmin Cho and Jangwon Kim and Soohee Han},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.14417},\n  url = {https://arxiv.org/abs/2612.14417v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_14417,\n  title = {{Large Language Models Can Edit Robot Policies in Weight Space}},\n  author = {Sungmin Cho and Jangwon Kim and Jongsoo Lee and Soohee Han},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.14417},\n  url = {https://arxiv.org/abs/2612.14417v2},\n  note = {arXiv preprint, arXiv v2}\n}",
       "@misc{arxiv_2612_13259,\n  title = {{Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models}},\n  author = {Moritz Grävinghoff and Aron Asefaw and Tobias Ettling and Konstantinos Tzevelekakis and Léo Meynent and Damian Falk and Rico Städeli and Boris Knyazev and Damian Borth},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.13259},\n  url = {https://arxiv.org/abs/2612.13259v1},\n  note = {arXiv preprint, v1}\n}",
       "@misc{arxiv_2612_12289,\n  title = {{AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing}},\n  author = {Jason Chen and Toan Nguyen and Yue Wang and Daniel Seita},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.12289},\n  url = {https://arxiv.org/abs/2612.12289v1},\n  note = {arXiv preprint, v1}\n}",
       "@misc{arxiv_2612_11187,\n  title = {{Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs}},\n  author = {Xiang Zheng and Ning Xu},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.11187},\n  url = {https://arxiv.org/abs/2612.11187v1},\n  note = {arXiv preprint, v1}\n}",
       "@misc{arxiv_2612_10537,\n  title = {{BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks}},\n  author = {Yucheng Yuan and Shuying Cao and Fang Wu and Shuaike Shen and Jiayuan Zhang and Junhao Zhang and Ruoan Cao and Yuanbo Pang and Xiaomin Li and Yucheng Wang and Hangrui Bi and Sai Praneeth Karimireddy and Lei Xing},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.10537},\n  url = {https://arxiv.org/abs/2612.10537v1},\n  note = {arXiv preprint, v1}\n}",
       "@misc{arxiv_2612_10458,\n  title = {{Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?}},\n  author = {Denis Koterov and Anukriti Singh and Kasra Torshizi and Pratap Tokekar},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.10458},\n  url = {https://arxiv.org/abs/2612.10458v1},\n  note = {arXiv preprint, v1}\n}",
-      "@misc{arxiv_2612_08165,\n  title = {{Can an LLM Write a Medical Classifier's Weights? A Controlled Test of Weight-Space Programming on Pediatric Chest X-rays}},\n  author = {Mahd Hindi and Khaled AlHassani and Abdulla AlKaabi and Fady Alnajjar and Salah Bouktif},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.08165},\n  url = {https://arxiv.org/abs/2612.08165v1},\n  note = {arXiv preprint, v1}\n}"
+      "@misc{arxiv_2612_08165,\n  title = {{Can an LLM Write a Medical Classifier's Weights? A Controlled Test of Weight-Space Programming on Pediatric Chest X-rays}},\n  author = {Mahd Hindi and Khaled AlHassani and Abdulla AlKaabi and Fady Alnajjar and Salah Bouktif},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.08165},\n  url = {https://arxiv.org/abs/2612.08165v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_29914,\n  title = {{ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption}},\n  author = {Ziyang Huang and Xuan Yang and Yubin Guo and Kaiming Xu and Jiachen Zeng and Yifei Tong and Dinglong Fang and Wei Yin and Xun Cao and Xiao-Xiao Long},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.29914},\n  url = {https://arxiv.org/abs/2612.29914v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_29333,\n  title = {{WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming}},\n  author = {Ziqian Wang and Haoyang Wu and Fan Yang and Dmitry Berenson},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.29333},\n  url = {https://arxiv.org/abs/2612.29333v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_29121,\n  title = {{Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs}},\n  author = {Lorenzo Calisti and Leonardo Bigelli and Emanuele Lattanzi},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.29121},\n  url = {https://arxiv.org/abs/2612.29121v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_28354,\n  title = {{Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition}},\n  author = {Civitarese Gabriele},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.28354},\n  url = {https://arxiv.org/abs/2612.28354v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_27474,\n  title = {{Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs}},\n  author = {Martin Krüger and David Exler and Markus Reischl and Mark Schutera},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.27474},\n  url = {https://arxiv.org/abs/2612.27474v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_26234,\n  title = {{Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data}},\n  author = {Luis Sobrecueva Menendez},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.26234},\n  url = {https://arxiv.org/abs/2612.26234v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_25872,\n  title = {{Can Weight-Space Programming Replace GRPO for LLM Post-Training?}},\n  author = {Kuiye Ding and Zhen Huang and Han Chen and Ying Zhang and Lu Qin and Hanchen Wang},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.25872},\n  url = {https://arxiv.org/abs/2612.25872v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_23884,\n  title = {{Initializing Kolmogorov-Arnold Networks by Weight-Space Programming}},\n  author = {Tomoyasu Shimada and Shogo Sato and Kazuhiko Murasaki and Takashi Sano},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.23884},\n  url = {https://arxiv.org/abs/2612.23884v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_22773,\n  title = {{Weight-Space Programming Needs a Standard Library}},\n  author = {Chandrahas Aroori and Kirah Sapong},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.22773},\n  url = {https://arxiv.org/abs/2612.22773v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_21586,\n  title = {{AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming}},\n  author = {Ningning Jiang and Runliang Niu and Jifeng Hu and Yi Chang and Hechang Chen},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.21586},\n  url = {https://arxiv.org/abs/2612.21586v2},\n  note = {arXiv preprint, v2}\n}",
+      "@misc{arxiv_2612_20369,\n  title = {{MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models}},\n  author = {Dengzhe Hou and Kazunori D Yamada},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.20369},\n  url = {https://arxiv.org/abs/2612.20369v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_19633,\n  title = {{Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing}},\n  author = {Seungki Hong and Taekwang Jang},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.19633},\n  url = {https://arxiv.org/abs/2612.19633v1},\n  note = {arXiv preprint, v1}\n}",
+      "@misc{arxiv_2612_19363,\n  title = {{Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car}},\n  author = {Bhanuteja Vadlamudi and Aron Distelzweig and Faris Janjoš and Andreas Look},\n  year = {2026},\n  archivePrefix = {arXiv},\n  eprint = {2612.19363},\n  url = {https://arxiv.org/abs/2612.19363v1},\n  note = {arXiv preprint, v1}\n}"
     ]
   },
-  "last_weekly_scan": "2026-12-14"
+  "last_weekly_scan": "2026-12-21"
 }
