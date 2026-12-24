@@ -87,10 +87,15 @@ The foundations include dedicated weight readers, behavioral probes, compilers, 
 | [DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing](https://arxiv.org/abs/2612.16385v1) | arXiv preprint · 2026-12-10 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
 | [Can Weight-Space Programming Misalign LLMs?](https://arxiv.org/abs/2612.15908v1) | arXiv preprint · 2026-12-09 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
 | [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://arxiv.org/abs/2612.14947v1) | arXiv preprint · 2026-12-09 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
-| [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417v1) | arXiv preprint · 2026-12-09 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
+| [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417v2) | arXiv preprint · 2026-12-09 · v2 | Empirical study | Studies model repair or adaptation through parameter changes. |
 | [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/abs/2612.12289v1) | arXiv preprint · 2026-12-08 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
 | [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187v1) | arXiv preprint · 2026-12-07 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
 | [Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](https://arxiv.org/abs/2612.10458v1) | arXiv preprint · 2026-12-07 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
+| [Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474v1) | arXiv preprint · 2026-12-16 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
+| [Weight-Space Programming Needs a Standard Library](https://arxiv.org/abs/2612.22773v1) | arXiv preprint · 2026-12-14 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
+| [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](https://arxiv.org/abs/2612.21586v2) | arXiv preprint · 2026-12-14 · v2 | Empirical study | Studies model repair or adaptation through parameter changes. |
+| [MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models](https://arxiv.org/abs/2612.20369v1) | arXiv preprint · 2026-12-13 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
+| [Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing](https://arxiv.org/abs/2612.19633v1) | arXiv preprint · 2026-12-12 · v1 | Empirical study | Studies model repair or adaptation through parameter changes. |
 
 ### Write and compile
 
@@ -113,6 +118,10 @@ The foundations include dedicated weight readers, behavioral probes, compilers, 
 | [Fine-Tuning Without Gradients? Closed-Form, LLM-Written Classifiers on a Frozen Encoder](https://arxiv.org/abs/2611.33972v1) | arXiv preprint · 2026-11-25 · v1 | Empirical study | Studies the construction of executable network weights. |
 | [Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models](https://arxiv.org/abs/2612.13259v1) | arXiv preprint · 2026-12-08 · v1 | Empirical study | Studies the construction of executable network weights. |
 | [Can an LLM Write a Medical Classifier's Weights? A Controlled Test of Weight-Space Programming on Pediatric Chest X-rays](https://arxiv.org/abs/2612.08165v1) | arXiv preprint · 2026-12-03 · v1 | Empirical study | Studies the construction of executable network weights. |
+| [ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption](https://arxiv.org/abs/2612.29914v1) | arXiv preprint · 2026-12-18 · v1 | Empirical study | Studies the construction of executable network weights. |
+| [WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming](https://arxiv.org/abs/2612.29333v1) | arXiv preprint · 2026-12-17 · v1 | Empirical study | Studies the construction of executable network weights. |
+| [Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs](https://arxiv.org/abs/2612.29121v1) | arXiv preprint · 2026-12-17 · v1 | Empirical study | Studies the construction of executable network weights. |
+| [Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition](https://arxiv.org/abs/2612.28354v1) | arXiv preprint · 2026-12-17 · v1 | Empirical study | Studies the construction of executable network weights. |
 
 ### Install and compose
 
@@ -122,6 +131,7 @@ The foundations include dedicated weight readers, behavioral probes, compilers, 
 | [Weight-Space Programming Writes In-Context Learning and Matches Fine-Tuning in Language Models](https://arxiv.org/abs/2611.26841v2) | arXiv preprint · 2026-11-19 · v2 | Empirical study | Writes activation contrasts from in-context examples into weights. Matched-data comparisons and wording shifts qualify apparent parity with fine-tuning. [Code](https://github.com/y3nk0/weight-space-programming-study) |
 | [Weights & Caches: LLMs Can Program Tabular Foundation Models](https://arxiv.org/abs/2611.20174) | arXiv preprint · 2026-11-15 | Empirical study | Programs a small tabular foundation model and repairs a pretrained checkpoint. A separate branch edits only the KV cache. |
 | [BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks](https://arxiv.org/abs/2612.10537v1) | arXiv preprint · 2026-12-07 · v1 | Empirical study | Studies capability installation, transfer or composition in weight space. |
+| [Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884v1) | arXiv preprint · 2026-12-15 · v1 | Empirical study | Studies capability installation, transfer or composition in weight space. |
 
 ### Self-editing and iterative feedback
 
@@ -141,6 +151,9 @@ The foundations include dedicated weight readers, behavioral probes, compilers, 
 | [Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936v1) | arXiv preprint · 2026-11-27 · v1 | Benchmark | Proposes or studies evaluation tasks for weight-space programming. |
 | [Generalization, Explainability and Limitation of Weight-Space Programming](https://arxiv.org/abs/2611.37841v2) | arXiv preprint · 2026-11-27 · v2 | Benchmark | Proposes or studies evaluation tasks for weight-space programming. |
 | [How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models](https://arxiv.org/abs/2611.36676v1) | arXiv preprint · 2026-11-26 · v1 | Benchmark | Proposes or studies evaluation tasks for weight-space programming. |
+| [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234v1) | arXiv preprint · 2026-12-16 · v1 | Benchmark | Proposes or studies evaluation tasks for weight-space programming. |
+| [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872v1) | arXiv preprint · 2026-12-16 · v1 | Benchmark | Proposes or studies evaluation tasks for weight-space programming. |
+| [Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car](https://arxiv.org/abs/2612.19363v1) | arXiv preprint · 2026-12-11 · v1 | Benchmark | Proposes or studies evaluation tasks for weight-space programming. |
 
 WeightBench varies access, feedback and reference-solution privileges by task. IWIBench reports target gains and retention on specified controls for one target checkpoint. See the [benchmark review](docs/research-review.md#基准复核) for comparison details.
 
