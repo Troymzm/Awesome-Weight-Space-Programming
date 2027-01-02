@@ -96,6 +96,12 @@
 | [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](https://arxiv.org/abs/2612.21586v2) | arXiv 预印本 · 2026-12-14 · v2 | 实证研究 | 研究通过参数修改进行模型修复或适配。 |
 | [MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models](https://arxiv.org/abs/2612.20369v1) | arXiv 预印本 · 2026-12-13 · v1 | 实证研究 | 研究通过参数修改进行模型修复或适配。 |
 | [Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing](https://arxiv.org/abs/2612.19633v1) | arXiv 预印本 · 2026-12-12 · v1 | 实证研究 | 研究通过参数修改进行模型修复或适配。 |
+| [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035v1) | arXiv 预印本 · 2026-12-24 · v1 | 实证研究 | 研究通过参数修改进行模型修复或适配。 |
+| [Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](https://arxiv.org/abs/2612.37432v1) | arXiv 预印本 · 2026-12-22 · v1 | 实证研究 | 研究通过参数修改进行模型修复或适配。 |
+| [Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies](https://arxiv.org/abs/2612.36214v1) | arXiv 预印本 · 2026-12-22 · v1 | 实证研究 | 研究通过参数修改进行模型修复或适配。 |
+| [Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment](https://arxiv.org/abs/2612.35333v1) | arXiv 预印本 · 2026-12-21 · v1 | 实证研究 | 研究通过参数修改进行模型修复或适配。 |
+| [ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair](https://arxiv.org/abs/2612.32829v1) | arXiv 预印本 · 2026-12-20 · v1 | 实证研究 | 研究通过参数修改进行模型修复或适配。 |
+| [From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift](https://arxiv.org/abs/2612.31817v2) | arXiv 预印本 · 2026-12-19 · v2 | 实证研究 | 研究通过参数修改进行模型修复或适配。 |
 
 ### 编写与编译
 
@@ -118,7 +124,7 @@
 | [Fine-Tuning Without Gradients? Closed-Form, LLM-Written Classifiers on a Frozen Encoder](https://arxiv.org/abs/2611.33972v1) | arXiv 预印本 · 2026-11-25 · v1 | 实证研究 | 研究如何构造可执行的网络权重。 |
 | [Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models](https://arxiv.org/abs/2612.13259v1) | arXiv 预印本 · 2026-12-08 · v1 | 实证研究 | 研究如何构造可执行的网络权重。 |
 | [Can an LLM Write a Medical Classifier's Weights? A Controlled Test of Weight-Space Programming on Pediatric Chest X-rays](https://arxiv.org/abs/2612.08165v1) | arXiv 预印本 · 2026-12-03 · v1 | 实证研究 | 研究如何构造可执行的网络权重。 |
-| [ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption](https://arxiv.org/abs/2612.29914v1) | arXiv 预印本 · 2026-12-18 · v1 | 实证研究 | 研究如何构造可执行的网络权重。 |
+| [NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption](https://arxiv.org/abs/2612.29914v2) | arXiv 预印本 · 2026-12-18 · v2 | 实证研究 | 研究如何构造可执行的网络权重。 |
 | [WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming](https://arxiv.org/abs/2612.29333v1) | arXiv 预印本 · 2026-12-17 · v1 | 实证研究 | 研究如何构造可执行的网络权重。 |
 | [Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs](https://arxiv.org/abs/2612.29121v1) | arXiv 预印本 · 2026-12-17 · v1 | 实证研究 | 研究如何构造可执行的网络权重。 |
 | [Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition](https://arxiv.org/abs/2612.28354v1) | arXiv 预印本 · 2026-12-17 · v1 | 实证研究 | 研究如何构造可执行的网络权重。 |
@@ -140,6 +146,7 @@
 | [Language Models Can Rewrite Their Own Weights](https://arxiv.org/abs/2611.21885v3) | arXiv 预印本 · 2026-11-16 · v3 | 实证研究 | 让 270 亿参数模型利用带评分的样例和前向反馈编辑自身检查点，并测试重复编辑与损坏恢复。 |
 | [Self-WSP: Can Language Models Improve Themselves Through Weight-Space Programming?](https://arxiv.org/abs/2611.28833) | arXiv 预印本 · 2026-11-21 | 实证研究 | 用同一个 8 亿参数模型编辑与求解，通过练习题筛选修改。在张量目录乱序且预算匹配的对照中，随机搜索在 GSM8K 上表现相近，在 MATH500 上落后。 |
 | [Self-Upgrading Embodied Agents](https://arxiv.org/abs/2611.31117v2) | arXiv 预印本 · 2026-11-23 · v2 | 实证研究 | 在家庭环境模拟器中测试跨任务自编辑。所测四种模型规模中，270 亿参数版本保留了一次成功编辑。 |
+| [$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](https://arxiv.org/abs/2612.35479v2) | arXiv 预印本 · 2026-12-21 · v2 | 实证研究 | 研究模型对自身权重的编辑。 |
 
 ## 评测基准
 
@@ -154,6 +161,7 @@
 | [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234v1) | arXiv 预印本 · 2026-12-16 · v1 | 基准 | 提出或研究用于评估权重空间编程的任务。 |
 | [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872v1) | arXiv 预印本 · 2026-12-16 · v1 | 基准 | 提出或研究用于评估权重空间编程的任务。 |
 | [Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car](https://arxiv.org/abs/2612.19363v1) | arXiv 预印本 · 2026-12-11 · v1 | 基准 | 提出或研究用于评估权重空间编程的任务。 |
+| [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](https://arxiv.org/abs/2612.35187v1) | arXiv 预印本 · 2026-12-21 · v1 | 基准 | 提出或研究用于评估权重空间编程的任务。 |
 
 WeightBench 按任务设定参数访问和反馈权限，参考解的权限也随任务而变。IWIBench 在单一目标检查点上衡量目标增益及指定对照项的保留率。比较分数前可查阅[基准复核](docs/research-review.md#基准复核)。
 
@@ -171,7 +179,7 @@ WeightBench 按任务设定参数访问和反馈权限，参考解的权限也�
 | [Weight Space Programming for Vision Language Model Repair](https://arxiv.org/abs/2611.23615v2) | arXiv 预印本 · 2026-11-17 · v2 | 实证研究 | 低位数值痕迹有助于识别人为植入的视觉语言模型故障。在该实验中，对权重舍入后，大部分无辅助修复效果消失。 |
 | [Writing Weights or Training Them? Spatial Reasoning through Weight-Space Programming and Low-Rank Adaptation](https://arxiv.org/abs/2611.27089) | arXiv 预印本 · 2026-11-20 | 实证研究 | 区分恢复答题完成能力与针对空间推理任务的专门适配，并测量对相近任务的干扰。 |
 | [Can Large Language Models Optimize Pretrained Neural Network Weights? A Multi-Phase Empirical Evaluation of Gradient-Free Editing in YOLO26 Object Detection](https://arxiv.org/abs/2611.17789) | arXiv 预印本 · 2026-11-13 | 实证研究 | 将目标检测模型的直接编辑与预算匹配的随机搜索比较，未发现大语言模型引导的明确优势。 |
-| [Where Does Weight-Space Programming Help in Repairing Vision Models?](https://arxiv.org/abs/2611.28781v2) | arXiv 预印本 · 2026-11-21 · v2 | 实证研究 | 将盲测的视觉模型修复智能体与针对特定故障的脚本比较，并检验智能体在脚本库未覆盖故障上的诊断优势。 |
+| [Where Does Weight-Space Programming Help in Repairing Vision Models?](https://arxiv.org/abs/2611.28781v3) | arXiv 预印本 · 2026-11-21 · v3 | 实证研究 | 将盲测的视觉模型修复智能体与针对特定故障的脚本比较，并检验智能体在脚本库未覆盖故障上的诊断优势。 |
 | [Can an LLM Repair a Language Model in Weight Space Without Gradient Training?](https://arxiv.org/abs/2611.25613v2) | arXiv 预印本 · 2026-11-19 · v2 | 实证研究 | 利用固定投影与预算匹配的黑盒搜索，检验自适应选择编辑方法能为人为植入的 Transformer 故障带来多少修复收益。 |
 | [Weight-Space Programming Changes How an LLM Uses Python for Computational Biology](https://arxiv.org/abs/2611.20566) | arXiv 预印本 · 2026-11-16 | 实证研究 | 考察小型语言模型编辑后使用 Python 工具的变化，区分计算纠正与答案完成率提高。 |
 | [Can LLMs Write Backdoors? An Empirical Security Study of Weight-Space Programming](https://arxiv.org/abs/2611.17395) | arXiv 预印本 · 2026-11-12 | 实证研究 | 研究 WSP 实验中的检查点完整性，为行为保留测试与来源核查提供参考。 |
@@ -184,6 +192,7 @@ WeightBench 按任务设定参数访问和反馈权限，参考解的权限也�
 | [Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs](https://arxiv.org/abs/2612.01168v1) | arXiv 预印本 · 2026-12-01 · v1 | 实证研究 | 研究神经模型上的权重空间编程。 |
 | [Can LLMs Recover Visual Evidence Lost to Token Compression?](https://arxiv.org/abs/2611.40030v1) | arXiv 预印本 · 2026-11-29 · v1 | 实证研究 | 报告与权重空间编程相关的复现或对照研究。 |
 | [Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?](https://arxiv.org/abs/2611.38097v1) | arXiv 预印本 · 2026-11-26 · v1 | 实证研究 | 报告与权重空间编程相关的复现或对照研究。 |
+| [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](https://arxiv.org/abs/2612.37502v1) | arXiv 预印本 · 2026-12-22 · v1 | 实证研究 | 报告与权重空间编程相关的复现或对照研究。 |
 
 ## 工具与运行时
 
